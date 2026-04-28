@@ -1,0 +1,23 @@
+# Rural Bank App – Python dependencies
+# Tested on Python 3.13 (Windows)
+# Install: pip install -r requirements.txt
+
+# Web framework (backend API)
+Flask==3.1.3
+Werkzeug==3.1.6
+
+# ORM + MySQL driver
+SQLAlchemy==2.0.48
+PyMySQL==1.1.2
+
+# Frontend
+streamlit==1.55.0
+
+# Data processing
+pandas==2.3.3
+
+# HTTP client (Streamlit → Flask calls)
+requests==2.32.5
+
+# Environment config (.env file support)
+python-dotenv==1.2.2
